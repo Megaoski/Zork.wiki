@@ -1,0 +1,1 @@
+In this page we will see all the NPC's that are avalaible throught your gameplay 

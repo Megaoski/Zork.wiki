@@ -66,4 +66,6 @@ The game consists in your character going forward an unexplored land where he ma
  
 Throught this land he will face many enemies(consult the NPC page here) in 8 different locations. In every location you may interact with the enviroment finding new items that will help you throught your journey (consult the items page here). 
 
+###Winning condition:
+Your only way of surviving in this adventure is to win the battle againts the final boss to be able to exit the world. If an NPC kills you throught the gameplay yo may have to start again since the beggining, unless you have some object that specifies a resurrection.
   

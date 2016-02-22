@@ -68,4 +68,7 @@ Throught this land he will face many enemies(consult the NPC page [here](NPC's p
 
 ###Winning condition:
 Your only way of surviving in this adventure is to win the battle againts the final boss to be able to exit the world. If an NPC kills you throught the gameplay yo may have to start again since the beggining, unless you have some object that specifies a resurrection.
+
+##External links:
+This link sends you to my Zork page, make sure to check it!
   

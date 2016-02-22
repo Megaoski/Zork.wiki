@@ -59,6 +59,9 @@ When you start the game it actually introduces you this story:
 
 >something, is now” you say. And so your journey begins.
 
-Then the game starts. You will choose the name of your character and 
+Then the game starts. You will choose the name of your character and then you may start exploring the map and all the locations.
+
+###Game:
+The game consists in your character going forward an unexplored land where he may face his fears and past experiences to redeem himself for his last life. Throught this land he will face many enemies(consult the NPC page) in 8 different locations. In every location you may interact with the enviroment 
 
   
